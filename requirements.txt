@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+streamlit
+sentence-transformers
+chromadb
+pydantic
+python-dotenv
+requests
+pdfplumber
